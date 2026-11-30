@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
-require_relative "spec_helper"
-require_relative "native_spec_helper"
+require_relative "../../spec_helper"
+require_relative "../../native_spec_helper"
 
 return unless LadlNativeSpecs.available?(legacy: false)
 

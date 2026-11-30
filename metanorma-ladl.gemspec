@@ -12,7 +12,7 @@ Gem::Specification.new do |s|
     "source_code_uri" => s.homepage,
     "changelog_uri" => "#{s.homepage}/releases",
     "bug_tracker_uri" => "#{s.homepage}/issues",
-    "rubygems_mfa_required" => "true"
+    "rubygems_mfa_required" => "true",
   }
   s.required_ruby_version = ">= 3.3"
   s.files = Dir["lib/**/*.rb", "ladl/iso-iec.lml", "ladl/iso-iec.yaml", "ladl/iso-native.lml", "ladl/iso-native.yaml", "ladl/README.adoc", "README.adoc", "LICENSE.txt"].select { |f| File.file?(f) }
