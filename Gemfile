@@ -1,4 +1,14 @@
 source "https://rubygems.org"
+
+# Keep local verification from recreating the removed CI lockfile. GitHub
+# Actions uses the default path so setup-ruby can manage its per-run lockfile.
+if respond_to?(:lockfile) && !ENV["GITHUB_ACTIONS"]
+  default_lockfile = File.expand_path("Gemfile.lock", __dir__)
+  if [nil, default_lockfile].include?(ENV["BUNDLE_LOCKFILE"])
+    lockfile File.expand_path("Gemfile.local.lock", __dir__)
+  end
+end
+
 gemspec
 
 gem "rake", "~> 13.0"
