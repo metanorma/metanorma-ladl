@@ -4,7 +4,7 @@ module LadlNativeSpecs
   OPTIONAL_REQUIRES = %w[nokogiri metanorma/document
                          metanorma/document/components/inline/fmt_ladl_label_data
                          metanorma/standoc/document metanorma/iso/document
-                         isodoc/iso/presentation_xml_convert isodoc/iso/html_convert
+                         isodoc/iso/presentation_xml_convert
                          metanorma/iso/publisher_identity metanorma/requirements/requirements].freeze
 
   def self.available?(legacy: false)
@@ -13,7 +13,6 @@ module LadlNativeSpecs
     require "metanorma/iso/document"
     if legacy
       require "isodoc/iso/presentation_xml_convert"
-      require "isodoc/iso/html_convert"
       require "metanorma/iso/publisher_identity"
       require "metanorma/requirements/requirements"
     end
